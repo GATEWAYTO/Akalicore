@@ -1,3 +1,5 @@
+<p align="left"><img src="assets/akalicore-logo.png" alt="Akali Core Logo" width="72" /></p>
+
 # Security Policy
 
 Akalicore is committed to keeping our apps safe, private, and free from tracking.

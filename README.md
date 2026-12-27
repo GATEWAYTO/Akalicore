@@ -1,6 +1,10 @@
-# Akalicore — Official Public App Hub
+<p align="center">
+  <img src="assets/akalicore-logo.png" alt="Akali Core Logo" width="140" />
+</p>
 
-**Free, ad-free, privacy-first Android apps by Akalicore (`@GATEWAYTO`).**
+<h1 align="center">Akali Core — Official Public App Hub</h1>
+
+<p align="center"><strong>Free, ad-free, privacy-first Android apps by Akalicore (<code>@GATEWAYTO</code>).</strong></p>
 
 Welcome to the official download and release hub for **Akalicore**. Every app published here is distributed as a verified, officially signed Android APK with zero ads, zero analytics trackers, and local-first privacy.
 
